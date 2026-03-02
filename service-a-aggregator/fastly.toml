@@ -1,0 +1,6 @@
+authors = ["you@example.com"]
+description = "Service A: parallel origin calls via send_async (pass), delegates cacheable work to Service B (service chaining)"
+language = "rust"
+manifest_version = 3
+name = "service-a-aggregator"
+service_id = ""

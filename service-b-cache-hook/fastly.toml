@@ -1,0 +1,6 @@
+authors = ["you@example.com"]
+description = "Service B: send()+set_after_send to rewrite cache headers, with debug headers (edgecompute.app hostname)"
+language = "rust"
+manifest_version = 3
+name = "service-b-cache-hook"
+service_id = ""
